@@ -28,5 +28,3 @@ The project uses a simulated dataset containing 250 fictional movie and series r
 - Platform-wise content distribution.
 - Movie vs. series comparison.
 
-## Project Status
-In Progress – Dashboard development and analysis.
